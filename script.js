@@ -1,50 +1,36 @@
-// Toggle class active 
-const navbarNav = document.querySelector('.navbar-nav');
+// HAMBURGER MENU
+const hamburger = document.getElementById("hamburger-menu");
+const navMenu = document.querySelector(".navbar .navbar-nav");
 
-// menu diclick
-document.querySelector('#hamburger-menu').onclick = () => {
-    navbarNav.classList.toggle('active');
-};
+if (hamburger && navMenu) {
+  // Buka / tutup saat tombol hamburger diklik
+  hamburger.addEventListener("click", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    navMenu.classList.toggle("active");
+  });
 
-// klik diluar sidebar 
-const hamburger = document.querySelector('#hamburger-menu');
-
-document.addEventListener('click', function(e) {
-    if(!hamburger.contains(e.target) && !navbarNav.contains(e.target)) {
-        navbarNav.classList.remove('active');
+  // Tutup saat klik di luar hamburger dan menu
+  document.addEventListener("click", (e) => {
+    if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+      navMenu.classList.remove("active");
     }
-});
+  });
 
-// FILTER KATEGORI PRODUK
-
-const tombolKategori = document.querySelectorAll(".kategori-btn");
-const kartuProduk = document.querySelectorAll(".daftar-produk-card");
-
-tombolKategori.forEach((tombol) => {
-  tombol.addEventListener("click", () => {
-    const kategori = tombol.dataset.kategori;
-
-    // Mengatur tombol aktif
-    tombolKategori.forEach((btn) => {
-      btn.classList.remove("active");
-    });
-
-    tombol.classList.add("active");
-
-    // Menampilkan produk sesuai kategori
-    kartuProduk.forEach((produk) => {
-      if (
-        kategori === "semua" ||
-        produk.dataset.kategori === kategori
-      ) {
-        produk.classList.remove("hidden");
-      } else {
-        produk.classList.add("hidden");
-      }
+  // Tutup saat salah satu link navigasi diklik
+  navMenu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navMenu.classList.remove("active");
     });
   });
-});
+}
 
+// Saat Discroll Menu Hilang
+window.addEventListener("scroll", () => {
+  if (navMenu && navMenu.classList.contains("active")) {
+    navMenu.classList.remove("active");
+  }
+});
 
 
 // MODAL DETAIL PRODUK
@@ -62,7 +48,6 @@ const tombolDetail = document.querySelectorAll(".detail-btn");
 
 tombolDetail.forEach((tombol) => {
   tombol.addEventListener("click", () => {
-
     const nama = tombol.dataset.nama;
     const harga = tombol.dataset.harga;
     const deskripsi = tombol.dataset.deskripsi;
@@ -75,12 +60,11 @@ tombolDetail.forEach((tombol) => {
     detailGambar.src = gambar;
     detailGambar.alt = nama;
 
-    const nomorWhatsApp = "6281234567890";
+    const nomorWhatsApp = "6282333497811";
 
     const pesan = `Halo TEFA Bakery, saya ingin memesan ${nama} dengan harga ${harga}.`;
 
-    tombolOrder.href =
-      `https://wa.me/${nomorWhatsApp}?text=${encodeURIComponent(pesan)}`;
+    tombolOrder.href = `https://wa.me/${nomorWhatsApp}?text=${encodeURIComponent(pesan)}`;
 
     modalDetail.classList.add("active");
   });
