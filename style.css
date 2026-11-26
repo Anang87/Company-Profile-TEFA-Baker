@@ -88,7 +88,7 @@ body {
 }
 
 /* HALAMAN BERANDA / INDEX.HTML*/
-/* Hero section */
+/* Section Hero */
 .hero {
   min-height: 100vh;
   width: 100%;
@@ -346,6 +346,7 @@ body {
   transform: translateY(-3px);
 }
 
+
 /* HALAMAN TENTANG / TENTANG.HTML */
 .tentang-header {
   padding: 9rem 8% 5rem;
@@ -506,7 +507,6 @@ body {
   position: relative;
   padding-left: 3rem;
   margin-bottom: 1.5rem;
-
   font-family: var(--font-isi);
   font-size: 1.1rem;
   line-height: 1.6;
@@ -530,6 +530,7 @@ body {
   font-size: 1rem;
   font-weight: 600;
 }
+
 
 /* HALAMAN MENU & PRODUK / MENU.HTML */
 .menu-banner {
@@ -770,6 +771,7 @@ body {
   transform: scale(0.97);
 }
 
+
 /* HALAMAN PROGRAM / PROGRAM.HTML */
 .program-header {
   padding: 9rem 8% 3rem;
@@ -886,6 +888,7 @@ body {
   line-height: 1.7;
   color: #e4d3be;
 }
+
 /* Tombol Hubungi Kami */
 .program-cta-button {
   position: absolute;
@@ -907,6 +910,7 @@ body {
   white-space: nowrap;
   transition: 0.3s ease;
 }
+
 /* Panah tombol */
 .program-cta-button::after {
   content: "→";
@@ -919,6 +923,7 @@ body {
 .program-cta-button:hover::after {
   transform: translateX(4px);
 }
+
 /* Gambar Banner */
 .program-cta-image {
   position: absolute;
@@ -935,6 +940,7 @@ body {
   object-position: center;
   display: block;
 }
+
 /* batas antara gambar dan cokelat */
 .program-cta-container::after {
   content: "";
@@ -1198,6 +1204,7 @@ body {
   margin-bottom: 0;
 }
 
+
 /* FOOTER */
 .footer {
   position: relative;
@@ -1318,6 +1325,9 @@ body {
   color: var(--primary);
 }
 
+
+
+
 /* MEDIA QUARIES */
 
 /* LAPTOP */
@@ -1396,7 +1406,6 @@ body {
       padding 0.35s ease,
       visibility 0.35s ease;
   }
-
   /* MENU SAAT DIBUKA */
   .navbar .navbar-nav.active {
     max-height: 350px;
@@ -1416,7 +1425,6 @@ body {
   margin: 0;
   padding: 0.4rem 0;
 }
-
 /* GARIS BAWAH */
 .navbar .navbar-nav a::after {
   content: "";
@@ -1432,7 +1440,6 @@ body {
   transform-origin: left center;
   transition: transform 0.80s ease;
 }
-
 .navbar .navbar-nav a:hover::after,
 .navbar .navbar-nav a.active::after {
   transform: scaleX(1);
@@ -1563,6 +1570,7 @@ body {
     font-size: 1.3rem;
   }
 
+
   /* TENTANG.HTML */
   /* Header Tentang */
   .tentang-header {
@@ -1591,7 +1599,6 @@ body {
   .profil-content p {
     font-size: 1.2rem;
   }
-
   .profil-image img {
     height: 28rem;
   }
@@ -1628,6 +1635,7 @@ body {
     padding: 2.5rem;
   }
 
+
   /* MENU.HTML */
   /* Banner Menu */
   .menu-banner {
@@ -1643,7 +1651,6 @@ body {
   .menu-banner-content p {
     font-size: 0.9rem;
   }
-
   /* Daftar Produk */
   .daftar-produk {
     padding: 3rem 5%;
@@ -1668,7 +1675,6 @@ body {
   .daftar-produk-desc p {
     font-size: 0.95rem;
   }
-
   /* Modal Detail */
   .modal-content {
     max-width: 650px;
@@ -1696,6 +1702,7 @@ body {
     padding: 12px;
   }
 
+
   /* PROGRAM.HTML */
   .program-header {
     padding: 8rem 5% 3rem;
@@ -1714,7 +1721,6 @@ body {
     grid-template-columns: 1fr;
     gap: 2.5rem;
   }
-
   /* Teks Program */
   .program-text h2 {
     font-size: 2.1rem;
@@ -1722,12 +1728,10 @@ body {
   .program-text p {
     font-size: 1.15rem;
   }
-
   /* Gambar Program */
   .program-image img {
     height: 30rem;
   }
-
   /* Banner Hubungi Kami */
   .program-cta {
     padding: 3rem 5%;
@@ -1758,6 +1762,7 @@ body {
     font-size: 0.9rem;
   }
 
+
   /* KONTAK.HTML */
   /* Header Kontak */
   .kontak-header {
@@ -1769,7 +1774,6 @@ body {
   .kontak-header p {
     font-size: 1.1rem;
   }
-
   /* Kontak Utama */
   .kontak-utama {
     padding: 3rem 5%;
@@ -1782,7 +1786,6 @@ body {
   .kontak-content {
     gap: 2rem;
   }
-
   /* Hubungi Kami */
   .hubungi-kami h2 {
     font-size: 2rem;
@@ -1790,13 +1793,11 @@ body {
   .hubungi-kami p {
     font-size: 1.1rem;
   }
-
   /* Media Sosial */
   .media-container {
     grid-template-columns: repeat(2, 1fr);
     gap: 1rem;
   }
-
   /* Lokasi dan Jam Operasional */
   .informasi-kontak {
     padding: 4rem 5%;
@@ -1816,10 +1817,11 @@ body {
     font-size: 1.1rem;
     padding: 1.3rem;
   }
+
+  /* Footer */
   .footer {
     padding: 3.5rem 5% 1.5rem;
   }
-
   /* Container Footer */
   .footer-container {
     display: grid;
@@ -1829,7 +1831,6 @@ body {
     align-items: start;
     padding: 1rem 0 3rem;
   }
-
   /* Brand */
   .footer-brand {
     grid-column: 1 / -1;
@@ -1837,45 +1838,36 @@ body {
     align-items: center;
     gap: 0.8rem;
   }
-
   .footer-brand img {
     width: 60px;
     height: 60px;
   }
-
   .footer-brand h2 {
     font-size: 2.3rem;
   }
-
   /* Navigasi */
   .footer-nav {
     grid-column: 1;
   }
-
   .footer-nav h3,
   .footer-contact h3 {
     font-size: 1.1rem;
     margin-bottom: 0.8rem;
   }
-
   .footer-nav li {
     margin-bottom: 0.5rem;
   }
-
   .footer-nav a {
     font-size: 0.9rem;
   }
-
   /* Hubungi Kami */
   .footer-contact {
     grid-column: 2;
   }
-
   .footer-contact p {
     font-size: 0.9rem;
     line-height: 1.6;
   }
-
   /* Media Sosial */
   .footer-social {
     display: flex;
@@ -1883,26 +1875,23 @@ body {
     gap: 0.6rem;
     flex-wrap: wrap;
   }
-
   .footer-social a {
     width: 30px;
     height: 30px;
   }
-
   .footer-social img {
     width: 16px;
     height: 16px;
   }
-
   /* Copyright */
   .footer-bottom {
     padding-top: 1rem;
   }
-
   .footer-bottom p {
     font-size: 0.9rem;
   }
 }
+
 
 /* Mobile Phone */
 @media (max-width: 450px) {
@@ -1934,6 +1923,7 @@ body {
   body {
     padding-top: 6.4rem;
   }
+
 
   /* INDEX.HTML */
   /* HERO */
@@ -2038,6 +2028,7 @@ body {
     font-size: 1.2rem;
   }
 
+
   /* TENTANG.HTML */
   .tentang-header {
     padding: 7rem 5% 2.5rem;
@@ -2124,6 +2115,7 @@ body {
     height: 2rem;
     font-size: 0.9rem;
   }
+
 
   /* MENU.HTML */
   .menu-banner {
@@ -2237,6 +2229,7 @@ body {
     line-height: 1.6;
   }
 
+
   /* PROGRAM.HTML */
   .program-section {
     padding: 2.5rem 5%;
@@ -2334,6 +2327,7 @@ body {
   .program-cta-button:hover {
     transform: translate(-50%, calc(-50% - 3px));
   }
+
 
   /* KONTAK.HTML */
   .kontak-header {
@@ -2434,6 +2428,8 @@ body {
     font-size: 0.95rem;
   }
 
+
+  /* Footer */
   .footer {
     padding: 2.5rem 5% 1rem;
   }
